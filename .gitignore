@@ -1,0 +1,9 @@
+# Game-generated files (per-user, not part of the project)
+2048_save.json
+2048_highscores.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
